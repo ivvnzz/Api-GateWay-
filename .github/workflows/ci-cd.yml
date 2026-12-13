@@ -11,6 +11,7 @@ on:
     tags:
       - ep2
       - ep3
+      - eft
 
 # El permiso para publicar paquetes se concede solamente al job de publicacion.
 permissions:
